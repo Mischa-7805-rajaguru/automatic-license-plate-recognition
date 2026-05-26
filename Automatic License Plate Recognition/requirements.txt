@@ -1,0 +1,14 @@
+# AI-Based ALPR System - Requirements
+# Install with: pip install -r requirements.txt
+
+# Core
+opencv-python>=4.8.0
+numpy>=1.24.0
+easyocr>=1.7.0
+
+# Deep Learning (Optional - for YOLO-based detection)
+ultralytics>=8.0.0       # YOLOv8 — more accurate plate detection
+torch>=2.0.0             # Required by ultralytics
+
+# Utilities
+Pillow>=10.0.0
